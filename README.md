@@ -5,7 +5,7 @@
 Passion project · Devine 2026–2027 · Final jury: 7 February 2027
 
 📓 **Dev diary:** https://renetruseva-prog.github.io/stitch-deck-dev-diary/
-📋 **Project board:** [GitHub Projects](https://github.com/YOUR-USERNAME/stitch-deck/projects)
+📋 **Project board:** [GitHub Projects](https://github.com/renetruseva-prog/stitch-deck/projects)
 
 ---
 
@@ -75,12 +75,12 @@ research/   notes, benchmarks and comparisons
    git add .
    git commit -m "Start Stitch Deck: README, blog, planning"
    git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/stitch-deck.git
+   git remote add origin https://github.com/renetruseva-prog/stitch-deck.git
    git push -u origin main
    ```
 3. **Blog:** Settings → Pages → Deploy from a branch → `main` / `/docs` → Save.
 4. **Milestones + issues:** install the [GitHub CLI](https://cli.github.com), then run `gh auth login` and `bash setup-github.sh`.
-5. **Project board:** Projects tab → New project → *Board* template, called "Stitch Deck". Add all issues (in the board: `+ Add item` → type `#` and pick them, or filter `repo:YOUR-USERNAME/stitch-deck is:issue`). Group by milestone if you like.
+5. **Project board:** Projects tab → New project → *Board* template, called "Stitch Deck". Add all issues (in the board: `+ Add item` → type `#` and pick them, or filter `repo:renetruseva-prog/stitch-deck is:issue`). Group by milestone if you like.
 
 </details>
 
